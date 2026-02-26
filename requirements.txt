@@ -1,0 +1,8 @@
+sentence-transformers
+umap-learn
+hdbscan
+gensim
+pandas
+tqdm
+scikit-learn
+numpy

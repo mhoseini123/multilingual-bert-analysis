@@ -1,0 +1,11 @@
+# Data and Results
+data/
+results/
+*.npy
+*.dat
+*.csv
+*.jsonl
+
+# Python
+__pycache__/
+.env
